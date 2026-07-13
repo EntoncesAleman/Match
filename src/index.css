@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Poppins", system-ui, sans-serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+
+  --color-cream: #fff8f0;
+  --color-brand-50: #fff1e9;
+  --color-brand-100: #ffe0cd;
+  --color-brand-200: #ffc199;
+  --color-brand-300: #ff9d5c;
+  --color-brand-400: #ff7e33;
+  --color-brand-500: #f8621a;
+  --color-brand-600: #db4a0d;
+  --color-brand-700: #b5390c;
+  --color-brand-800: #8f2f10;
+  --color-brand-900: #742a12;
+
+  --color-teal-50: #eefbf9;
+  --color-teal-100: #d3f4ef;
+  --color-teal-500: #17a398;
+  --color-teal-600: #128378;
+  --color-teal-700: #0f6a62;
+
+  --color-ink: #2b2320;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-cream text-ink font-sans antialiased;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display;
+  }
+}
+
+@keyframes wag {
+  0%, 100% { transform: rotate(-6deg); }
+  50% { transform: rotate(10deg); }
+}
+.animate-wag {
+  animation: wag 0.6s ease-in-out infinite;
+  transform-origin: bottom left;
+}
